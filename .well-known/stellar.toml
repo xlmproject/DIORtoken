@@ -1,1 +1,23 @@
+# DIOR TOKEN — Stellar TOML
+VERSION="2.0.0"
 
+NETWORK_PASSPHRASE="Public Global Stellar Network ; September 2015"
+HORIZON_URL="https://horizon.stellar.org"
+ACCOUNTS=["GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"]
+
+[DOCUMENTATION]
+ORG_NAME="DIOR TOKEN"
+ORG_URL="https://diortoken.pages.dev/"
+ORG_DESCRIPTION="DIOR TOKEN is a luxury-inspired digital asset concept built on the Stellar network. This website presents the token identity and a sports-and-culture inspired collection. Stellar enables fast, low-cost transfers and token issuance for a global digital asset ecosystem."
+ORG_TWITTER=""
+ORG_GITHUB=""
+ORG_OFFICIAL_EMAIL=""
+
+[[CURRENCIES]]
+code="DIOR"
+issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
+display_decimals=7
+name="DIOR TOKEN"
+desc="A luxury-inspired digital token concept combining distinctive style, ambition and the Stellar network. Explore the DIOR TOKEN identity and its digital asset community."
+image="https://diortoken.pages.dev/assets/dior-token-logo.jpg"
+is_asset_anchored=false
