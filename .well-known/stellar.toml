@@ -14,7 +14,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DIOR TOKEN"
 image="https://diortoken.pages.dev/assets/DIOR.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="ATLANTA"
@@ -22,7 +21,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="ATLANTA"
 image="https://diortoken.pages.dev/assets/ATLANTA.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="BOSTON"
@@ -30,7 +28,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="BOSTON"
 image="https://diortoken.pages.dev/assets/BOSTON.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="CHICAGO"
@@ -38,7 +35,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="CHICAGO"
 image="https://diortoken.pages.dev/assets/CHICAGO.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="CLEVELAND"
@@ -46,7 +42,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="CLEVELAND"
 image="https://diortoken.pages.dev/assets/CLEVELAND.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="CURRY"
@@ -54,7 +49,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="CURRY"
 image="https://diortoken.pages.dev/assets/CURRY.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="DALLAS"
@@ -62,7 +56,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DALLAS"
 image="https://diortoken.pages.dev/assets/DALLAS.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="DAVIS"
@@ -70,7 +63,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DAVIS"
 image="https://diortoken.pages.dev/assets/DAVIS.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="DENVER"
@@ -78,7 +70,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DENVER"
 image="https://diortoken.pages.dev/assets/DENVER.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="DETROT"
@@ -86,7 +77,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DETROT"
 image="https://diortoken.pages.dev/assets/DETROT.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="DURANT"
@@ -94,7 +84,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DURANT"
 image="https://diortoken.pages.dev/assets/DURANT.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="EMBIIO"
@@ -102,7 +91,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="EMBIIO"
 image="https://diortoken.pages.dev/assets/EMBIIO.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="FEVER"
@@ -110,7 +98,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="FEVER"
 image="https://diortoken.pages.dev/assets/FEVER.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="GOLDEN"
@@ -118,7 +105,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="GOLDEN"
 image="https://diortoken.pages.dev/assets/GOLDEN.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="HOUSTON"
@@ -126,7 +112,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="HOUSTON"
 image="https://diortoken.pages.dev/assets/HOUSTON.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="INDIANA"
@@ -134,7 +119,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="INDIANA"
 image="https://diortoken.pages.dev/assets/INDIANA.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="JOKIC"
@@ -142,7 +126,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="JOKIC"
 image="https://diortoken.pages.dev/assets/JOKIC.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="KOBE"
@@ -150,7 +133,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="KOBE"
 image="https://diortoken.pages.dev/assets/KOBE.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="LAKERS"
@@ -158,7 +140,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LAKERS"
 image="https://diortoken.pages.dev/assets/LAKERS.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="LARRYBIRO"
@@ -166,7 +147,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LARRYBIRO"
 image="https://diortoken.pages.dev/assets/LARRYBIRO.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="LASVEGAS"
@@ -174,7 +154,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LASVEGAS"
 image="https://diortoken.pages.dev/assets/LASVEGAS.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="LEBRON"
@@ -182,7 +161,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LEBRON"
 image="https://diortoken.pages.dev/assets/LEBRON.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="LIBERTY"
@@ -190,7 +168,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LIBERTY"
 image="https://diortoken.pages.dev/assets/LIBERTY.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="LUKA"
@@ -198,7 +175,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LUKA"
 image="https://diortoken.pages.dev/assets/LUKA.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="MEMPHIS"
@@ -206,7 +182,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MEMPHIS"
 image="https://diortoken.pages.dev/assets/MEMPHIS.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="MIAMI"
@@ -214,7 +189,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MIAMI"
 image="https://diortoken.pages.dev/assets/MIAMI.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="MILWAUKEE"
@@ -222,7 +196,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MILWAUKEE"
 image="https://diortoken.pages.dev/assets/MILWAUKEE.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="MINNESOTA"
@@ -230,7 +203,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MINNESOTA"
 image="https://diortoken.pages.dev/assets/MINNESOTA.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="MYSTICS"
@@ -238,7 +210,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MYSTICS"
 image="https://diortoken.pages.dev/assets/MYSTICS.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="NBM"
@@ -246,7 +217,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="NBM"
 image="https://diortoken.pages.dev/assets/NBM.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="ORLANDO"
@@ -254,7 +224,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="ORLANDO"
 image="https://diortoken.pages.dev/assets/ORLANDO.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="PHOENIX"
@@ -262,7 +231,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="PHOENIX"
 image="https://diortoken.pages.dev/assets/PHOENIX.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="PORTLAND"
@@ -270,7 +238,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="PORTLAND"
 image="https://diortoken.pages.dev/assets/PORTLAND.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="SANANTONIO"
@@ -278,7 +245,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="SANANTONIO"
 image="https://diortoken.pages.dev/assets/SANANTONIO.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="STORM"
@@ -286,7 +252,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="STORM"
 image="https://diortoken.pages.dev/assets/STORM.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="TATUM"
@@ -294,7 +259,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="TATUM"
 image="https://diortoken.pages.dev/assets/TATUM.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="TORONTO"
@@ -302,7 +266,6 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="TORONTO"
 image="https://diortoken.pages.dev/assets/TORONTO.png"
-is_asset_anchored=false
 
 [[CURRENCIES]]
 code="UTAHJAZZ"
@@ -310,4 +273,3 @@ issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="UTAHJAZZ"
 image="https://diortoken.pages.dev/assets/UTAHJAZZ.png"
-is_asset_anchored=false
