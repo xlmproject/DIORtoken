@@ -13,7 +13,6 @@ code="DIOR"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DIOR TOKEN"
-desc="A luxury-inspired digital token concept combining distinctive style, ambition and the Stellar network. Explore the DIOR TOKEN identity and its digital asset community."
 image="https://diortoken.pages.dev/assets/DIOR.png"
 is_asset_anchored=false
 
@@ -22,17 +21,14 @@ code="ATLANTA"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="ATLANTA"
-Inspired by the legendary spirit of basketball, ATLANTA TOKEN represents strength, competition, and ambition. Connected to the global digital currency market, ATLANTA embraces a forward-looking vision, creating a path toward worldwide recognition, innovation, and future opportunities. A new journey, driven by global ambition."
 image="https://diortoken.pages.dev/assets/ATLANTA.png"
 is_asset_anchored=false
-
 
 [[CURRENCIES]]
 code="BOSTON"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="BOSTON"
-Inspired by the legendary spirit of Boston basketball, BOSTON TOKEN represents strength, teamwork, excellence, and determination. Connected to the global digital currency market, BOSTON embraces a vision of worldwide reach, innovation, and future opportunities. Built on ambition, driven by a winning spirit, and focused on the future."
 image="https://diortoken.pages.dev/assets/BOSTON.png"
 is_asset_anchored=false
 
@@ -41,7 +37,6 @@ code="CHICAGO"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="CHICAGO"
-Inspired by the legendary legacy of Chicago basketball, CHICAGO TOKEN represents power, passion, determination, and excellence. Connected to the global digital currency market, CHICAGO embraces a worldwide vision focused on innovation, growth, and future opportunities. A symbol of ambition, built for a new era of digital possibilities."
 image="https://diortoken.pages.dev/assets/CHICAGO.png"
 is_asset_anchored=false
 
@@ -50,7 +45,6 @@ code="CLEVELAND"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="CLEVELAND"
-Inspired by the strength and competitive spirit of Cleveland basketball, CLEVELAND TOKEN represents determination, teamwork, and ambition. Connected to the global digital currency market, CLEVELAND embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by passion, built for the future."
 image="https://diortoken.pages.dev/assets/CLEVELAND.png"
 is_asset_anchored=false
 
@@ -59,7 +53,6 @@ code="CURRY"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="CURRY"
-Inspired by the extraordinary talent and legendary basketball spirit of Stephen Curry, CURRY TOKEN represents precision, excellence, confidence, and innovation. Connected to the global digital currency market, CURRY embraces a worldwide vision focused on growth, opportunity, and future potential. A symbol of ambition, built to inspire the next generation of digital assets."
 image="https://diortoken.pages.dev/assets/CURRY.png"
 is_asset_anchored=false
 
@@ -68,7 +61,6 @@ code="DALLAS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DALLAS"
-Inspired by the competitive spirit and proud basketball legacy of Dallas, DALLAS TOKEN represents strength, teamwork, ambition, and excellence. Connected to the global digital currency market, DALLAS embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by determination, aiming for a global future."
 image="https://diortoken.pages.dev/assets/DALLAS.png"
 is_asset_anchored=false
 
@@ -77,7 +69,6 @@ code="DAVIS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DAVIS"
-Inspired by the outstanding basketball talent and competitive spirit of Anthony Davis, DAVIS TOKEN represents strength, discipline, performance, and determination. Connected to the global digital currency market, DAVIS embraces a worldwide vision focused on innovation, growth, and future opportunities. Built on ambition, driven by excellence, and looking toward the future."
 image="https://diortoken.pages.dev/assets/DAVIS.png"
 is_asset_anchored=false
 
@@ -86,7 +77,6 @@ code="DENVER"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DENVER"
-Inspired by the championship spirit and basketball legacy of Denver, DENVER TOKEN represents teamwork, strength, determination, and excellence. Connected to the global digital currency market, DENVER embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by ambition, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/DENVER.png"
 is_asset_anchored=false
 
@@ -95,7 +85,6 @@ code="DETROT"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DETROT"
-Inspired by the legendary basketball heritage of Detroit, DETROIT TOKEN represents toughness, resilience, teamwork, and determination. Connected to the global digital currency market, DETROIT embraces a worldwide vision focused on innovation, growth, and future opportunities. Built on strength, driven by ambition, and inspired by champions."
 image="https://diortoken.pages.dev/assets/DETROT.png"
 is_asset_anchored=false
 
@@ -104,7 +93,6 @@ code="DURANT"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="DURANT"
-Inspired by the extraordinary basketball talent and championship legacy of Kevin Durant, DURANT TOKEN represents excellence, strength, precision, and ambition. Connected to the global digital currency market, DURANT embraces a worldwide vision focused on innovation, growth, and future opportunities. A symbol of greatness, driven by ambition and built for the future."
 image="https://diortoken.pages.dev/assets/DURANT.png"
 is_asset_anchored=false
 
@@ -113,7 +101,6 @@ code="EMBIIO"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="EMBIIO"
-Inspired by the incredible basketball talent and competitive spirit of Joel Embiid, EMBIID TOKEN represents power, determination, confidence, and excellence. Connected to the global digital currency market, EMBIID embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by strength, inspired by greatness, and looking toward the future."
 image="https://diortoken.pages.dev/assets/EMBIIO.png"
 is_asset_anchored=false
 
@@ -122,7 +109,6 @@ code="FEVER"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="FEVER"
-Inspired by the passion and competitive spirit of the Indiana Fever basketball team, FEVER TOKEN represents energy, teamwork, determination, and ambition. Connected to the global digital currency market, FEVER embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by passion, inspired by champions, and focused on the future."
 image="https://diortoken.pages.dev/assets/FEVER.png"
 is_asset_anchored=false
 
@@ -131,7 +117,6 @@ code="GOLDEN"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="GOLDEN"
-Inspired by the championship legacy and winning spirit of Golden State basketball, GOLDEN TOKEN represents excellence, teamwork, strength, and ambition. Connected to the global digital currency market, GOLDEN embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by champions, driven by success, and built for the future."
 image="https://diortoken.pages.dev/assets/GOLDEN.png"
 is_asset_anchored=false
 
@@ -140,7 +125,6 @@ code="HOUSTON"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="HOUSTON"
-Inspired by the powerful basketball legacy of Houston, HOUSTON TOKEN represents strength, determination, teamwork, and ambition. Connected to the global digital currency market, HOUSTON embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by competitive spirit, inspired by greatness, and built for the future."
 image="https://diortoken.pages.dev/assets/HOUSTON.png"
 is_asset_anchored=false
 
@@ -149,7 +133,6 @@ code="INDIANA"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="INDIANA"
-Inspired by the legendary basketball heritage of Indiana, INDIANA TOKEN represents passion, teamwork, resilience, and determination. Connected to the global digital currency market, INDIANA embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by a winning spirit, inspired by basketball excellence, and looking toward a global future."
 image="https://diortoken.pages.dev/assets/INDIANA.png"
 is_asset_anchored=false
 
@@ -158,7 +141,6 @@ code="JOKIC"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="JOKIC"
-Inspired by the exceptional basketball talent and unique playing style of Nikola Jokić, JOKIC TOKEN represents intelligence, excellence, precision, and determination. Connected to the global digital currency market, JOKIC embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by greatness, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/JOKIC.png"
 is_asset_anchored=false
 
@@ -167,7 +149,6 @@ code="KOBE"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="KOBE"
-Inspired by the legendary legacy and unstoppable mentality of Kobe Bryant, KOBE TOKEN represents greatness, discipline, determination, and excellence. Connected to the global digital currency market, KOBE embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by a champion's mindset, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/KOBE.png"
 is_asset_anchored=false
 
@@ -176,7 +157,6 @@ code="LAKERS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LAKERS"
-Inspired by the legendary history and championship tradition of the Los Angeles Lakers, LAKERS TOKEN represents greatness, teamwork, ambition, and excellence. Connected to the global digital currency market, LAKERS embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by champions, driven by a winning spirit, and built for the future."
 image="https://diortoken.pages.dev/assets/LAKERS.png"
 is_asset_anchored=false
 
@@ -185,7 +165,6 @@ code="LARRYBIRO"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LARRYBIRO"
-Inspired by the legendary basketball career and competitive spirit of Larry Bird, LARRYBIRD TOKEN represents intelligence, leadership, determination, and excellence. Connected to the global digital currency market, LARRYBIRD embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by a true basketball legend, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/LARRYBIRO.png"
 is_asset_anchored=false
 
@@ -194,7 +173,6 @@ code="LASVEGAS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LASVEGAS"
-Inspired by the dynamic energy and competitive spirit of Las Vegas basketball, LAS VEGAS TOKEN represents ambition, excitement, strength, and opportunity. Connected to the global digital currency market, LAS VEGAS embraces a worldwide vision focused on innovation, growth, and future possibilities. Driven by ambition, powered by energy, and looking toward a global future."
 image="https://diortoken.pages.dev/assets/LASVEGAS.png"
 is_asset_anchored=false
 
@@ -203,7 +181,6 @@ code="LEBRON"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LEBRON"
-Inspired by the legendary career and extraordinary achievements of LeBron James, LEBRON TOKEN represents greatness, leadership, strength, and determination. Connected to the global digital currency market, LEBRON embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by a champion, driven by excellence, and built for the future."
 image="https://diortoken.pages.dev/assets/LEBRON.png"
 is_asset_anchored=false
 
@@ -212,7 +189,6 @@ code="LIBERTY"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LIBERTY"
-Inspired by the passion and competitive spirit of the New York Liberty basketball team, LIBERTY TOKEN represents freedom, strength, teamwork, and ambition. Connected to the global digital currency market, LIBERTY embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by determination, inspired by champions, and built for a global future."
 image="https://diortoken.pages.dev/assets/LIBERTY.png"
 is_asset_anchored=false
 
@@ -221,7 +197,6 @@ code="LUKA"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="LUKA"
-Inspired by the extraordinary basketball talent and creative playing style of Luka Dončić, LUKA TOKEN represents skill, intelligence, confidence, and determination. Connected to the global digital currency market, LUKA embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by greatness, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/LUKA.png"
 is_asset_anchored=false
 
@@ -230,7 +205,6 @@ code="MEMPHIS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MEMPHIS"
-Inspired by the fearless spirit and competitive basketball legacy of the Memphis Grizzlies, MEMPHIS TOKEN represents strength, resilience, teamwork, and determination. Connected to the global digital currency market, MEMPHIS embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by strength, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/MEMPHIS.png"
 is_asset_anchored=false
 
@@ -239,7 +213,6 @@ code="MIAMI"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MIAMI"
-Inspired by the championship culture and competitive spirit of the Miami Heat, MIAMI TOKEN represents passion, strength, teamwork, and determination. Connected to the global digital currency market, MIAMI embraces a worldwide vision focused on innovation, growth, and future opportunities. Powered by ambition, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/MIAMI.png"
 is_asset_anchored=false
 
@@ -248,7 +221,6 @@ code="MILWAUKEE"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MILWAUKEE"
-Inspired by the powerful basketball legacy and championship spirit of the Milwaukee Bucks, MILWAUKEE TOKEN represents strength, resilience, teamwork, and ambition. Connected to the global digital currency market, MILWAUKEE embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by determination, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/MILWAUKEE.png"
 is_asset_anchored=false
 
@@ -257,7 +229,6 @@ code="MINNESOTA"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MINNESOTA"
-Inspired by the competitive spirit and basketball legacy of the Minnesota Timberwolves, MINNESOTA TOKEN represents strength, courage, teamwork, and determination. Connected to the global digital currency market, MINNESOTA embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by ambition, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/MINNESOTA.png"
 is_asset_anchored=false
 
@@ -266,7 +237,6 @@ code="MYSTICS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="MYSTICS"
-Inspired by the competitive spirit and basketball legacy of the Washington Mystics, MYSTICS TOKEN represents strength, determination, teamwork, and excellence. Connected to the global digital currency market, MYSTICS embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by ambition, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/MYSTICS.png"
 is_asset_anchored=false
 
@@ -275,7 +245,6 @@ code="NBM"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="NBM"
-Inspired by the global passion for basketball and the legacy of legendary players, NBM TOKEN represents strength, ambition, teamwork, and excellence. Connected to the global digital currency market, NBM embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by ambition, powered by basketball culture, and built for the future."
 image="https://diortoken.pages.dev/assets/NBM.png"
 is_asset_anchored=false
 
@@ -284,7 +253,6 @@ code="ORLANDO"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="ORLANDO"
-Inspired by the basketball legacy and competitive spirit of the Orlando Magic, ORLANDO TOKEN represents energy, teamwork, strength, and determination. Connected to the global digital currency market, ORLANDO embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by champions, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/ORLANDO.png"
 is_asset_anchored=false
 
@@ -293,7 +261,6 @@ code="PHOENIX"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="PHOENIX"
-Inspired by the powerful basketball spirit and competitive legacy of the Phoenix Suns, PHOENIX TOKEN represents resilience, passion, strength, and determination. Connected to the global digital currency market, PHOENIX embraces a worldwide vision focused on innovation, growth, and future opportunities. Rising with ambition, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/PHOENIX.png"
 is_asset_anchored=false
 
@@ -302,7 +269,6 @@ code="PORTLAND"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="PORTLAND"
-Inspired by the proud basketball tradition and competitive spirit of the Portland Trail Blazers, PORTLAND TOKEN represents passion, resilience, teamwork, and determination. Connected to the global digital currency market, PORTLAND embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by ambition, inspired by champions, and built for the future."
 image="https://diortoken.pages.dev/assets/PORTLAND.png"
 is_asset_anchored=false
 
@@ -311,7 +277,6 @@ code="SANANTONIO"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="SANANTONIO"
-Inspired by the legendary basketball heritage and championship culture of the San Antonio Spurs, SAN ANTONIO TOKEN represents discipline, teamwork, strength, and excellence. Connected to the global digital currency market, SAN ANTONIO embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by champions, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/SANANTONIO.png"
 is_asset_anchored=false
 
@@ -320,7 +285,6 @@ code="STORM"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="STORM"
-Inspired by the championship spirit and competitive legacy of the Seattle Storm, STORM TOKEN represents power, resilience, teamwork, and determination. Connected to the global digital currency market, STORM embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by strength, powered by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/STORM.png"
 is_asset_anchored=false
 
@@ -329,7 +293,6 @@ code="TATUM"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="TATUM"
-Inspired by the exceptional basketball talent and championship mentality of Jayson Tatum, TATUM TOKEN represents excellence, confidence, leadership, and determination. Connected to the global digital currency market, TATUM embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by greatness, driven by ambition, and built for the future."
 image="https://diortoken.pages.dev/assets/TATUM.png"
 is_asset_anchored=false
 
@@ -338,7 +301,6 @@ code="TORONTO"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="TORONTO"
-Inspired by the championship legacy and competitive spirit of the Toronto Raptors, TORONTO TOKEN represents strength, teamwork, resilience, and ambition. Connected to the global digital currency market, TORONTO embraces a worldwide vision focused on innovation, growth, and future opportunities. Inspired by champions, driven by determination, and built for the future."
 image="https://diortoken.pages.dev/assets/TORONTO.png"
 is_asset_anchored=false
 
@@ -347,6 +309,5 @@ code="UTAHJAZZ"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
 name="UTAHJAZZ"
-Inspired by the rich basketball heritage and competitive spirit of the Utah Jazz, UTAH JAZZ TOKEN represents passion, teamwork, strength, and determination. Connected to the global digital currency market, UTAH JAZZ embraces a worldwide vision focused on innovation, growth, and future opportunities. Driven by ambition, inspired by basketball excellence, and built for the future."
 image="https://diortoken.pages.dev/assets/UTAHJAZZ.png"
 is_asset_anchored=false
