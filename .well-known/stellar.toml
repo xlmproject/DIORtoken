@@ -142,13 +142,6 @@ name="LAKERS"
 image="https://diortoken.pages.dev/assets/LAKERS.png"
 
 [[CURRENCIES]]
-code="LARRYBIRO"
-issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
-display_decimals=7
-name="LARRYBIRO"
-image="https://diortoken.pages.dev/assets/LARRYBIRO.png"
-
-[[CURRENCIES]]
 code="LASVEGAS"
 issuer="GCPIKRVPRZJNMQ7X3MUVBGY2MNKEGO4XB2SX6F6BFUI4P5Y7U4Q27PTC"
 display_decimals=7
